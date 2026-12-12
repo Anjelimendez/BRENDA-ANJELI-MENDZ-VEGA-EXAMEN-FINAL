@@ -1,0 +1,16 @@
+Rama de trabajo actual:
+analisis-estadistico
+
+Ramas:
+* analisis-estadistico
+  main
+
+Historial:
+02a27f6 (HEAD -> analisis-estadistico) Actualizar evidencia final para revisión en main
+fb85c1c Retirar figuras duplicadas y conservar las cuatro finales
+f0c572e Nombrar figuras con identificador de entrega
+b686d68 Actualizar historial final de entrega
+7048969 Agregar respuestas verificadas y productos del análisis
+c4888d2 (main) Crear estructura reproducible y datos del examen
+0cd5369 Guardar evidencia de historial y rama
+8b5d32c Completar análisis estadístico reproducible
